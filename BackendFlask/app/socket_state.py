@@ -1,0 +1,7 @@
+TEACHER_ROOMS = {}
+
+ALERT_CACHE = {}
+
+FRAME_TRACKER = {}
+
+USER_SOCKETS = {}
